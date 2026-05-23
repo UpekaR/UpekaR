@@ -62,9 +62,11 @@ I combine **technical skills, research, and real-world practice** to build a str
 ---
 
 ## 🏆 Certifications & Learning
-- 🛡️ Google Cybersecurity Certificate *(in progress)*  
-- 🌐 Meta Front-End & Back-End Development *(in progress)*  
-- 📊 Google Project Management Certificate *(in progress)*  
+- 🤖 **IBM Generative AI Engineering Professional Certificate** *(in progress)*
+- 🛡️ **Google Cybersecurity Professional Certificate** *(in progress)*
+- 🌐 **Meta Front-End & Back-End Development** *(in progress)*
+- 🧠 **IBM Introduction to Machine Learning** *(in progress)*
+- 💻 **Microsoft Introduction to C++ Programming** *(in progress)*
 
 ---
 
@@ -79,7 +81,7 @@ I combine **technical skills, research, and real-world practice** to build a str
 ## 📫 Connect With Me
 **Email:** upekarathnayaka0@icloud.com  
 **LinkedIn:** www.linkedin.com/in/upeka-rathnayaka <br>
-**Portfolio:** https://upekarathnayaka.pro/ 
+**Portfolio:** https://upekarathnayaka.tech/ 
 
 ---
 
