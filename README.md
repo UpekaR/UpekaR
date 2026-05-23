@@ -7,7 +7,7 @@
 
 ## 🌟 About Me
 - 🎓 Final-year **Computer Science** student Based in Riga, Latvia 
-- 🔐 Strong interest in **Cybersecurity** — my long-term career direction  
+- 🔐 Strong interest in **Cybersecurity** 
 - 💻 Solid foundation in **C++** and system-level problem solving  
 - 🐍 Interested in **Python automation & scripting**  
 - 👩‍💻 Currently building a **browser extension for identifying high-risk websites**
