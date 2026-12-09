@@ -18,7 +18,7 @@ I combine **technical skills, research, and real-world practice** to build a str
 
 ## 💼 Experience & Research
 
-### 🌐 WordPress Credits Program (Ongoing)
+### 🌐 WordPress Credits Program 
 - Contributing to real-world **WordPress ecosystem tasks and projects**  
 - Gaining hands-on experience in **web development, debugging, and collaboration workflows**  
 - Working under mentorship in an international developer environment  
