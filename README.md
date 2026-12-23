@@ -1,6 +1,6 @@
 # 👋 Hi, I'm **Upeka Rathnayaka**
 
-### 🚀 CS Final Year | Cybersecurity | Web Development | Python Automation | C++  
+### 🚀 CS Final Year | Cybersecurity | Software Development | Python Automation | C++  
 ### ⚡ Building real-world systems with precision, discipline, and long-term vision  
 
 ---
